@@ -8,3 +8,10 @@ matplotlib==3.8.0
 seaborn==0.13.0
 Pillow==10.0.0
 imodels==1.3.12
+flask
+pandas
+numpy
+scikit-learn
+joblib
+catboost
+gunicorn
