@@ -1,0 +1,51 @@
+﻿employee_department,employee_campus,employee_position,employee_seniority_years,is_contractor,employee_classification,has_foreign_citizenship,has_criminal_record,has_medical_history,employee_origin_country,total_printed_pages,num_printed_pages_off_hours,total_files_burned,burned_from_other,is_abroad,trip_day_number,hostility_country_level,num_entries,num_unique_campus,late_exit_flag,entry_during_weekend,is_malicious
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,4,0,0,0,0,1,1,0,1,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,0,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,2,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,1,0,0,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,0,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,1,0,0,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,0,0,0,0,0,2,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,9,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,44,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,38,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,8,0,40,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,9,0,0,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,10,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,4,0,0,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,35,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,2,0,38,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,29,0,0,0,0,0,0,0,0,0
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,36,0,0,0,0,0,0,0,0,0,0,1
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,92,0,0,0,0,0,0,0,0,0,0,1
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,88,0,0,0,0,0,0,2,1,0,0,1
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,51,20,0,0,0,0,0,1,2,0,0,1
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,30,0,0,0,0,0,0,2,1,0,0,1
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,7,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,19,0,0,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,44,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,43,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,3,0,0,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,3,0,0,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,38,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,0,0,0,0,0,1,1,0,1,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,5,1,4,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,32,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,4,0,0,0,0,0,0,2,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,28,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,6,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,44,0,0,0,0,2,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,5,0,37,0,0,0,0,0,0,0,0,0
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,23,0,28,0,0,0,0,2,1,0,0,0
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,45,0,0,0,0,0,0,0,0,0,0,1
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,125,0,0,0,0,0,0,0,0,0,0,1
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,53,0,29,0,0,0,0,2,3,0,0,1
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,0,0,16,0,0,0,0,1,1,0,0,1
+Operations and Manufacturing,Campus C,Logistics Manager,16,0,1,0,0,0,France,148,0,0,0,0,0,0,4,1,0,0,1
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,8,0,39,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,29,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,30,0,0,0,0,2,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,11,3,0,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,3,0,0,0,0,0,0,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,0,0,41,0,0,0,0,1,1,0,0,0
+Engineering Department,Campus C,Design Engineer,22,0,2,0,0,0,Georgia,4,0,33,0,0,0,0,1,1,0,0,0
